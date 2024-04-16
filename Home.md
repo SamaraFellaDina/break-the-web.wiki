@@ -12,3 +12,15 @@ In deze opdracht ga ik samen met [Zainab]() & [Yu Jing]() kijken naar de preform
 
 ## Naar welke websites word er gekeken?
 * [a18 Sierbestrating](https://www.a18sierbestrating.nl/) Een bestratings bedrijf in Doetichem
+
+
+## 2. Afbeeldingen
+## 3. Custom fonts/icons fonts
+## 4. Kleur & kleurenblindheid
+## 5. Muis/Trackpad
+## 6. Javascript (volledig)
+Wat houd deze test in? Door middel van deze test kijk ik of deze website goed funtioneert zonder het gebruik van `Javascript`. Onderzoek wat er gebeurt als JavaScript uit staat, het niet goed doet of wordt geblokkeerd in verband met veiligheids-instellingen. Doet alles het nog? Werk het menu goed? Kun je formulieren nog wel gebuiken?
+
+
+## 7. Content/Ad blockers
+Onderzoek wat er gebeurt als content en/of ad blockers aan staan.
